@@ -17,6 +17,13 @@ https://github.com/LumoSolutions/yerd
 
 ---
 
+> [!IMPORTANT]
+> **Yerd has moved.** This repository holds the original Go version of Yerd, which is no longer actively developed. Yerd has been rebuilt from the ground up and now lives at **[forjedio/yerd](https://github.com/forjedio/yerd)**, with downloads and documentation at **[yerd.app](https://yerd.app)**.
+>
+> The new Yerd is a fast, rootless local PHP development environment for macOS and Linux. It has a desktop app and a CLI, and you don't need `sudo` for everyday work. It serves your projects on `.test` domains over trusted HTTPS, runs a different PHP version per site, and manages databases, caches, mail capture and more. No Docker required.
+>
+> **New users should start at [yerd.app](https://yerd.app).** Please open issues and feature requests on [forjedio/yerd](https://github.com/forjedio/yerd/issues).
+
 ## 🚀 Why YERD?
 
 **Stop wrestling with PHP versions. Start building.**
